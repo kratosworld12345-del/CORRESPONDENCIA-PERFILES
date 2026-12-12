@@ -1,0 +1,15 @@
+{
+  "formato": 1,
+  "perfiles": [
+    {
+      "id": "p7857077c2c98961c",
+      "nombre": "IFI MVES",
+      "version": 1,
+      "publicado": "2026-12-12T14:21:57Z",
+      "novedades": "Modelos IFI (SD/CD, con y sin medida) y reglas actuales.",
+      "tamano": 593805,
+      "sha256": "22ad62f24096a3182f0b0be35598659cce6db78a00d44b9a560495a505522709",
+      "firma": "kn42EByNd8J8CiUh6f/NXxPBCiInZlKWHZwMxETN44GtHVnztDzKUOpbkSO2GrX9+FOjUkSod/V0Y5UOQ9rdJg=="
+    }
+  ]
+}
